@@ -129,3 +129,19 @@ nav { position: relative; padding: 5px; border: 1px solid rgb(244 241 230 / .25)
 /* значок строго по центру круглой кнопки */
 .round { display: flex; align-items: center; justify-content: center; line-height: 0; }
 .row .round { padding: 0; }
+
+/* обложки направлений */
+.directions { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin-top: 14px; }
+.directions a { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 14px 8px; border: 2px solid var(--green); border-radius: 18px; color: var(--green); text-decoration: none; transition: transform .2s; }
+.directions a:hover { transform: translateY(-4px); }
+.directions .picture { width: 84px; height: 70px; }
+.cover { display: flex; align-items: center; gap: 16px; }
+.cover > div { flex: 1; min-width: 0; }
+.cover .picture { width: 120px; height: 100px; flex-shrink: 0; }
+@media (max-width: 600px) {
+  .cover .picture { width: 72px; height: 60px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .directions a { transition: none; }
+}
+.toolbar .button { text-align: center; }
