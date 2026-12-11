@@ -1,5 +1,6 @@
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import Books from '../components/Books'
+import Cover from '../components/Cover'
 import { useCourses } from '../context/CoursesContext'
 import { colorOf } from '../colors'
 import { plural } from '../plural'
@@ -23,8 +24,11 @@ function CourseDetails() {
   return (
     <article>
       <header className="cover" style={{ background: colorOf(course.category) }}>
-        <h1>{course.title}</h1>
-        <p>{course.category} · {course.level} · {course.hours} {plural(course.hours, 'час', 'часа', 'часов')}</p>
+        <div>
+          <h1>{course.title}</h1>
+          <p>{course.category} · {course.level} · {course.hours} {plural(course.hours, 'час', 'часа', 'часов')}</p>
+        </div>
+        <Cover category={course.category} />
       </header>
       <p>{course.description}</p>
       <div className="toolbar">

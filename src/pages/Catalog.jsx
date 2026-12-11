@@ -1,11 +1,13 @@
 import { useState } from 'react'
+import { useSearchParams } from 'react-router-dom'
 import CourseItem from '../components/CourseItem'
 import { useCourses } from '../context/CoursesContext'
 
 function Catalog() {
   const { courses } = useCourses()
   const [search, setSearch] = useState('')
-  const [category, setCategory] = useState('')
+  const [params] = useSearchParams() // направление из адреса ?category=
+  const [category, setCategory] = useState(params.get('category') ?? '')
   const [view, setView] = useState('list') // по результатам сравнения: список
 
   const categories = [...new Set(courses.map((c) => c.category))]
