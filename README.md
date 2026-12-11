@@ -18,4 +18,4 @@ React, React Router (HashRouter), Context API, localStorage, CSS Flexbox/Grid.
 - https://openlibrary.org/search.json — открытое API Open Library (книги по теме курса).
 
 ## Ссылка на приложение
-(добавить после публикации)
+https://marth444.github.io/online_school/

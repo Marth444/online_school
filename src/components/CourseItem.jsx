@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import { useCourses } from '../context/CoursesContext'
 import { colorOf } from '../colors'
 import { plural } from '../plural'
+import Cover from './Cover'
 
 // один компонент для обоих вариантов: список и карточки
 function CourseItem({ course, view = 'list' }) {
@@ -16,7 +17,7 @@ function CourseItem({ course, view = 'list' }) {
       </span>
       <div className="info">
         <Link to={`/courses/${course.id}`}>{course.title}</Link>
-        <span className="meta">{course.category} · {course.level}</span>
+        <span className="meta"><Cover category={course.category} small /> {course.category} · {course.level}</span>
         {view === 'cards' && <p>{course.description}</p>}
       </div>
       <button

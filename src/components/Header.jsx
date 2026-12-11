@@ -19,7 +19,7 @@ function Header() {
         <Flask className="logo-icon" />
         <span>
           <b>Колба</b>
-          <small>онлайн-школа</small>
+          <small>навигатор курсов</small>
         </span>
       </Link>
       <nav>

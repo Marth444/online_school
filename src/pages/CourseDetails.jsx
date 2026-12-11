@@ -4,6 +4,7 @@ import Cover from '../components/Cover'
 import { useCourses } from '../context/CoursesContext'
 import { colorOf } from '../colors'
 import { plural } from '../plural'
+import { badgesOf } from '../badges'
 import NotFound from './NotFound'
 
 function CourseDetails() {
@@ -27,6 +28,9 @@ function CourseDetails() {
         <div>
           <h1>{course.title}</h1>
           <p>{course.category} · {course.level} · {course.hours} {plural(course.hours, 'час', 'часа', 'часов')}</p>
+          <div className="badges">
+            {badgesOf(course).map((b) => <span key={b}>{b}</span>)}
+          </div>
         </div>
         <Cover category={course.category} />
       </header>

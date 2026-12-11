@@ -1,8 +1,362 @@
 [
-  { "id": "1", "title": "Python с нуля", "category": "Программирование", "level": "Начальный", "hours": 36, "topic": "python", "description": "Переменные, условия, циклы и первые небольшие программы." },
-  { "id": "2", "title": "Основы веб-дизайна", "category": "Дизайн", "level": "Начальный", "hours": 24, "topic": "web design", "description": "Сетка, типографика, цвет и макет первой страницы." },
-  { "id": "3", "title": "React для начинающих", "category": "Программирование", "level": "Средний", "hours": 40, "topic": "react javascript", "description": "Компоненты, состояние, формы и маршрутизация." },
-  { "id": "4", "title": "Английский для IT", "category": "Языки", "level": "Средний", "hours": 30, "topic": "english for information technology", "description": "Чтение документации и рабочая переписка." },
-  { "id": "5", "title": "Анализ данных в таблицах", "category": "Аналитика", "level": "Начальный", "hours": 18, "topic": "spreadsheet data analysis", "description": "Формулы, сводные таблицы и диаграммы." },
-  { "id": "6", "title": "SQL и базы данных", "category": "Аналитика", "level": "Средний", "hours": 28, "topic": "sql", "description": "Запросы, соединения таблиц и группировка." }
+ {
+  "id": "1",
+  "title": "Python с нуля",
+  "category": "Программирование",
+  "level": "Начальный",
+  "hours": 36,
+  "topic": "python",
+  "description": "Переменные, условия, циклы и первые небольшие программы."
+ },
+ {
+  "id": "2",
+  "title": "Основы веб-дизайна",
+  "category": "Дизайн",
+  "level": "Начальный",
+  "hours": 24,
+  "topic": "web design",
+  "description": "Сетка, типографика, цвет и макет первой страницы."
+ },
+ {
+  "id": "3",
+  "title": "React для начинающих",
+  "category": "Программирование",
+  "level": "Средний",
+  "hours": 40,
+  "topic": "react javascript",
+  "description": "Компоненты, состояние, формы и маршрутизация."
+ },
+ {
+  "id": "4",
+  "title": "Английский для IT",
+  "category": "Языки",
+  "level": "Средний",
+  "hours": 30,
+  "topic": "english for information technology",
+  "description": "Чтение документации и рабочая переписка."
+ },
+ {
+  "id": "5",
+  "title": "Анализ данных в таблицах",
+  "category": "Аналитика",
+  "level": "Начальный",
+  "hours": 18,
+  "topic": "spreadsheet data analysis",
+  "description": "Формулы, сводные таблицы и диаграммы."
+ },
+ {
+  "id": "6",
+  "title": "SQL и базы данных",
+  "category": "Аналитика",
+  "level": "Средний",
+  "hours": 28,
+  "topic": "sql",
+  "description": "Запросы, соединения таблиц и группировка."
+ },
+ {
+  "id": "7",
+  "title": "JavaScript: основы",
+  "category": "Программирование",
+  "level": "Начальный",
+  "hours": 32,
+  "topic": "javascript",
+  "description": "Типы данных, функции, массивы и работа с DOM."
+ },
+ {
+  "id": "8",
+  "title": "HTML и CSS с нуля",
+  "category": "Программирование",
+  "level": "Начальный",
+  "hours": 20,
+  "topic": "html css",
+  "description": "Разметка страниц, селекторы, блочная модель и flexbox."
+ },
+ {
+  "id": "9",
+  "title": "Git и GitHub",
+  "category": "Программирование",
+  "level": "Начальный",
+  "hours": 10,
+  "topic": "git version control",
+  "description": "Коммиты, ветки, слияние и работа с удалённым репозиторием."
+ },
+ {
+  "id": "10",
+  "title": "Основы алгоритмов",
+  "category": "Программирование",
+  "level": "Средний",
+  "hours": 34,
+  "topic": "algorithms",
+  "description": "Сортировки, поиск, рекурсия и оценка сложности."
+ },
+ {
+  "id": "11",
+  "title": "Node.js и серверы",
+  "category": "Программирование",
+  "level": "Средний",
+  "hours": 30,
+  "topic": "node.js",
+  "description": "Модули, запросы, простой сервер и работа с файлами."
+ },
+ {
+  "id": "12",
+  "title": "TypeScript для разработчиков",
+  "category": "Программирование",
+  "level": "Средний",
+  "hours": 26,
+  "topic": "typescript",
+  "description": "Типы, интерфейсы и перенос JavaScript-проекта на TypeScript."
+ },
+ {
+  "id": "13",
+  "title": "Тестирование программ",
+  "category": "Программирование",
+  "level": "Продвинутый",
+  "hours": 22,
+  "topic": "software testing",
+  "description": "Модульные тесты, моки и проверка интерфейса."
+ },
+ {
+  "id": "14",
+  "title": "Архитектура веб-приложений",
+  "category": "Программирование",
+  "level": "Продвинутый",
+  "hours": 38,
+  "topic": "web application architecture",
+  "description": "Слои приложения, API и организация кода в больших проектах."
+ },
+ {
+  "id": "15",
+  "title": "Композиция и цвет",
+  "category": "Дизайн",
+  "level": "Начальный",
+  "hours": 16,
+  "topic": "color theory",
+  "description": "Баланс, акценты, цветовые схемы и контраст."
+ },
+ {
+  "id": "16",
+  "title": "Типографика",
+  "category": "Дизайн",
+  "level": "Начальный",
+  "hours": 14,
+  "topic": "typography",
+  "description": "Шрифтовые пары, иерархия заголовков и читаемость текста."
+ },
+ {
+  "id": "17",
+  "title": "Figma с нуля",
+  "category": "Дизайн",
+  "level": "Начальный",
+  "hours": 20,
+  "topic": "figma",
+  "description": "Фреймы, компоненты, автолейаут и передача макетов."
+ },
+ {
+  "id": "18",
+  "title": "UX-исследования",
+  "category": "Дизайн",
+  "level": "Средний",
+  "hours": 28,
+  "topic": "user experience research",
+  "description": "Интервью, тесты удобства и выводы для дизайна."
+ },
+ {
+  "id": "19",
+  "title": "Дизайн мобильных приложений",
+  "category": "Дизайн",
+  "level": "Средний",
+  "hours": 32,
+  "topic": "mobile app design",
+  "description": "Навигация, жесты, размеры элементов и платформенные правила."
+ },
+ {
+  "id": "20",
+  "title": "Прототипирование интерфейсов",
+  "category": "Дизайн",
+  "level": "Средний",
+  "hours": 18,
+  "topic": "interface prototyping",
+  "description": "Схемы переходов, кликабельные прототипы и проверка гипотез."
+ },
+ {
+  "id": "21",
+  "title": "Дизайн-системы",
+  "category": "Дизайн",
+  "level": "Продвинутый",
+  "hours": 26,
+  "topic": "design systems",
+  "description": "Токены, компоненты и правила их использования в команде."
+ },
+ {
+  "id": "22",
+  "title": "Доступный дизайн",
+  "category": "Дизайн",
+  "level": "Продвинутый",
+  "hours": 12,
+  "topic": "accessibility web",
+  "description": "Контраст, управление с клавиатуры и экранные читалки."
+ },
+ {
+  "id": "23",
+  "title": "Анимация в интерфейсах",
+  "category": "Дизайн",
+  "level": "Продвинутый",
+  "hours": 15,
+  "topic": "interface animation",
+  "description": "Принципы движения, тайминги и переходы между состояниями."
+ },
+ {
+  "id": "24",
+  "title": "Английский с нуля",
+  "category": "Языки",
+  "level": "Начальный",
+  "hours": 40,
+  "topic": "english language",
+  "description": "Базовая грамматика, лексика и простые диалоги."
+ },
+ {
+  "id": "25",
+  "title": "Разговорный английский",
+  "category": "Языки",
+  "level": "Начальный",
+  "hours": 28,
+  "topic": "spoken english",
+  "description": "Практика диалогов, произношение и повседневная лексика."
+ },
+ {
+  "id": "26",
+  "title": "Немецкий для начинающих",
+  "category": "Языки",
+  "level": "Начальный",
+  "hours": 36,
+  "topic": "german language",
+  "description": "Алфавит, артикли, спряжение глаголов и базовая лексика."
+ },
+ {
+  "id": "27",
+  "title": "Испанский для путешествий",
+  "category": "Языки",
+  "level": "Начальный",
+  "hours": 24,
+  "topic": "spanish language",
+  "description": "Фразы для поездок, числа, заказ еды и ориентирование."
+ },
+ {
+  "id": "28",
+  "title": "Деловая переписка",
+  "category": "Языки",
+  "level": "Средний",
+  "hours": 16,
+  "topic": "business english",
+  "description": "Письма, встречи, переговоры и вежливые формулы."
+ },
+ {
+  "id": "29",
+  "title": "Подготовка к IELTS",
+  "category": "Языки",
+  "level": "Средний",
+  "hours": 44,
+  "topic": "ielts",
+  "description": "Четыре части экзамена, типовые задания и стратегии."
+ },
+ {
+  "id": "30",
+  "title": "Французский для начинающих",
+  "category": "Языки",
+  "level": "Начальный",
+  "hours": 34,
+  "topic": "french language",
+  "description": "Произношение, времена глагола и первые разговоры."
+ },
+ {
+  "id": "31",
+  "title": "Академическое письмо",
+  "category": "Языки",
+  "level": "Продвинутый",
+  "hours": 20,
+  "topic": "academic writing",
+  "description": "Структура эссе, аргументация и оформление ссылок."
+ },
+ {
+  "id": "32",
+  "title": "Технический перевод",
+  "category": "Языки",
+  "level": "Продвинутый",
+  "hours": 24,
+  "topic": "technical translation",
+  "description": "Термины, стиль документации и работа с глоссариями."
+ },
+ {
+  "id": "33",
+  "title": "Основы статистики",
+  "category": "Аналитика",
+  "level": "Начальный",
+  "hours": 22,
+  "topic": "statistics",
+  "description": "Среднее, разброс, вероятность и проверка гипотез."
+ },
+ {
+  "id": "34",
+  "title": "Python для анализа данных",
+  "category": "Аналитика",
+  "level": "Средний",
+  "hours": 34,
+  "topic": "python data analysis",
+  "description": "Pandas, очистка данных, группировка и графики."
+ },
+ {
+  "id": "35",
+  "title": "Визуализация данных",
+  "category": "Аналитика",
+  "level": "Средний",
+  "hours": 20,
+  "topic": "data visualization",
+  "description": "Выбор типа диаграммы, цвет и подписи на графиках."
+ },
+ {
+  "id": "36",
+  "title": "Excel для работы",
+  "category": "Аналитика",
+  "level": "Начальный",
+  "hours": 14,
+  "topic": "excel",
+  "description": "Формулы, фильтры, условное форматирование и таблицы."
+ },
+ {
+  "id": "37",
+  "title": "Power BI и дашборды",
+  "category": "Аналитика",
+  "level": "Средний",
+  "hours": 24,
+  "topic": "business intelligence",
+  "description": "Модель данных, отчёты и интерактивные панели."
+ },
+ {
+  "id": "38",
+  "title": "A/B-тестирование",
+  "category": "Аналитика",
+  "level": "Продвинутый",
+  "hours": 18,
+  "topic": "ab testing",
+  "description": "Планирование эксперимента, метрики и оценка результатов."
+ },
+ {
+  "id": "39",
+  "title": "Продуктовая аналитика",
+  "category": "Аналитика",
+  "level": "Средний",
+  "hours": 26,
+  "topic": "product analytics",
+  "description": "Воронки, удержание, когорты и метрики продукта."
+ },
+ {
+  "id": "40",
+  "title": "Машинное обучение: введение",
+  "category": "Аналитика",
+  "level": "Продвинутый",
+  "hours": 42,
+  "topic": "machine learning",
+  "description": "Регрессия, классификация и оценка качества моделей."
+ }
 ]

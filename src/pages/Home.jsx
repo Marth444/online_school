@@ -15,7 +15,7 @@ function Home() {
       <section className="hero">
         <div>
           <h1>Учитесь <em>в своём темпе</em></h1>
-          <p>Небольшие курсы онлайн-школы «Колба».</p>
+          <p>Небольшие курсы в навигаторе «Колба».</p>
           <Link className="button" to="/courses">Выбрать курс</Link>
         </div>
         <Flask className="hero-art" />
@@ -43,6 +43,13 @@ function Home() {
           <CourseItem key={c.id} course={c} />
         ))}
       </ul>
+
+      <h2>Как это работает</h2>
+      <ol className="steps">
+        <li><b>1</b><span>Найдите курс<small>Поиск по названию и фильтр по направлению.</small></span></li>
+        <li><b>2</b><span>Прочитайте описание<small>На странице курса есть книги по теме.</small></span></li>
+        <li><b>3</b><span>Запишитесь<small>Курс появится в разделе «Мои курсы».</small></span></li>
+      </ol>
     </>
   )
 }

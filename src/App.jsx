@@ -30,7 +30,10 @@ function App() {
           </Routes>
         )}
       </main>
-      <footer className="footer">Колба · учебный проект на React</footer>
+      <footer className="footer">
+        <span>Колба · учебный проект на React</span>
+        <span>Вопросы: hello@kolba.example</span>
+      </footer>
     </>
   )
 }

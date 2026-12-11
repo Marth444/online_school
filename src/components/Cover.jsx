@@ -34,10 +34,10 @@ const pictures = {
 // книга для направлений, у которых нет своего рисунка
 const book = <path d="M60 30 C46 20 30 22 20 26 V80 C30 76 46 74 60 84 C74 74 90 76 100 80 V26 C90 22 74 20 60 30 Z M60 30 V84" />
 
-function Cover({ category }) {
+function Cover({ category, small }) {
   return (
-    <svg className="picture" viewBox="0 0 120 100" aria-hidden="true">
-      <g fill="none" stroke="#12412f" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round">
+    <svg className={small ? 'picture small' : 'picture'} viewBox="0 0 120 100" aria-hidden="true">
+      <g fill="none" stroke="#12412f" strokeWidth={small ? 9 : 4} strokeLinecap="round" strokeLinejoin="round">
         {pictures[category] ?? book}
       </g>
     </svg>
