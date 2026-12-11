@@ -8,11 +8,13 @@ const pictures = {
   ),
   Дизайн: (
     <>
-      <circle cx="50" cy="54" r="30" />
-      <circle cx="40" cy="42" r="4" />
-      <circle cx="60" cy="42" r="4" />
-      <circle cx="36" cy="62" r="4" />
-      <path d="M72 78 L100 22 L108 26 L80 82 L70 88 Z" />
+      <path d="M58 14 C30 14 12 34 12 56 C12 78 30 88 48 86 C58 85 56 76 62 72 C70 67 78 74 88 72 C104 68 110 54 106 42 C101 26 82 14 58 14 Z" />
+      <circle cx="36" cy="72" r="5" />
+      <circle cx="30" cy="46" r="4" />
+      <circle cx="44" cy="30" r="4" />
+      <circle cx="62" cy="26" r="4" />
+      <circle cx="80" cy="32" r="4" />
+      <circle cx="92" cy="50" r="4" />
     </>
   ),
   Языки: (

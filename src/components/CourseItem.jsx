@@ -11,6 +11,12 @@ function CourseItem({ course, view = 'list' }) {
 
   return (
     <li className={view === 'cards' ? 'card' : 'row'}>
+      {/* в карточке сверху крупный рисунок на цветном фоне направления */}
+      {view === 'cards' && (
+        <div className="banner" style={{ background: colorOf(course.category) }}>
+          <Cover category={course.category} />
+        </div>
+      )}
       <span className="hours" style={{ background: colorOf(course.category) }}>
         <b>{course.hours}</b>
         <span>{plural(course.hours, 'час', 'часа', 'часов')}</span>
