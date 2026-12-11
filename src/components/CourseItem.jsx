@@ -24,7 +24,11 @@ function CourseItem({ course, view = 'list' }) {
         onClick={() => toggleMy(course.id)}
         aria-label={`${chosen ? 'Убрать из моих' : 'Добавить в мои'}: ${course.title}`}
       >
-        {chosen ? '✓' : '+'}
+        {/* значок нарисован фигурой, поэтому стоит ровно по центру */}
+        <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true">
+          <path d={chosen ? 'M4 10.5 L8 14.5 L16 6' : 'M10 4 V16 M4 10 H16'}
+            fill="none" stroke="#12412f" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
       </button>
     </li>
   )
