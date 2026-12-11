@@ -1,0 +1,8 @@
+[
+  { "id": "1", "title": "Python с нуля", "category": "Программирование", "level": "Начальный", "hours": 36, "topic": "python", "description": "Переменные, условия, циклы и первые небольшие программы." },
+  { "id": "2", "title": "Основы веб-дизайна", "category": "Дизайн", "level": "Начальный", "hours": 24, "topic": "web design", "description": "Сетка, типографика, цвет и макет первой страницы." },
+  { "id": "3", "title": "React для начинающих", "category": "Программирование", "level": "Средний", "hours": 40, "topic": "react javascript", "description": "Компоненты, состояние, формы и маршрутизация." },
+  { "id": "4", "title": "Английский для IT", "category": "Языки", "level": "Средний", "hours": 30, "topic": "english for information technology", "description": "Чтение документации и рабочая переписка." },
+  { "id": "5", "title": "Анализ данных в таблицах", "category": "Аналитика", "level": "Начальный", "hours": 18, "topic": "spreadsheet data analysis", "description": "Формулы, сводные таблицы и диаграммы." },
+  { "id": "6", "title": "SQL и базы данных", "category": "Аналитика", "level": "Средний", "hours": 28, "topic": "sql", "description": "Запросы, соединения таблиц и группировка." }
+]
