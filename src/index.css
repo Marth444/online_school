@@ -125,3 +125,7 @@ nav { position: relative; padding: 5px; border: 1px solid rgb(244 241 230 / .25)
   .wave { height: 14px; }
   .header { margin-bottom: 8px; }
 }
+
+/* значок строго по центру круглой кнопки */
+.round { display: flex; align-items: center; justify-content: center; line-height: 0; }
+.row .round { padding: 0; }
